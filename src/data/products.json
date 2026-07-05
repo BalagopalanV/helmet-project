@@ -1,0 +1,66 @@
+[
+  {
+    "id": "1",
+    "name": "Steelbird Air Helmet",
+    "sku": "SB-AIR-001",
+    "brand": "Steelbird",
+    "category": "Full Face",
+    "mrp": 2200,
+    "sellingPrice": 1899,
+    "stock": 34,
+    "status": "Active",
+    "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRbImYH6Gwl2PpEB_QwxZenpT-A3hh7oZF9dXxNq1LoD9N4NT0m16dgiimLZtgVASnPQn0C1O5PfMp2Eou-NJeQ3HBMk03Bjh2hvbmXCc_PZDA6laNe-xRN"
+  },
+  {
+    "id": "2",
+    "name": "Vega Cruiser Helmet",
+    "sku": "VG-CRZ-014",
+    "brand": "Vega",
+    "category": "Open Face",
+    "mrp": 1800,
+    "sellingPrice": 1499,
+    "stock": 12,
+    "status": "Active",
+    "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRbImYH6Gwl2PpEB_QwxZenpT-A3hh7oZF9dXxNq1LoD9N4NT0m16dgiimLZtgVASnPQn0C1O5PfMp2Eou-NJeQ3HBMk03Bjh2hvbmXCc_PZDA6laNe-xRN"
+
+  },
+  {
+    "id": "3",
+    "name": "Studds Thunder D5",
+    "sku": "ST-THD-205",
+    "brand": "Studds",
+    "category": "Full Face",
+    "mrp": 1600,
+    "sellingPrice": 1350,
+    "stock": 0,
+    "status": "Inactive",
+        "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRbImYH6Gwl2PpEB_QwxZenpT-A3hh7oZF9dXxNq1LoD9N4NT0m16dgiimLZtgVASnPQn0C1O5PfMp2Eou-NJeQ3HBMk03Bjh2hvbmXCc_PZDA6laNe-xRN"
+
+  },
+  {
+    "id": "4",
+    "name": "AXOR Apex Racing Helmet",
+    "sku": "AX-APX-098",
+    "brand": "AXOR",
+    "category": "Full Face",
+    "mrp": 4500,
+    "sellingPrice": 3999,
+    "stock": 8,
+    "status": "Active",
+    "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRbImYH6Gwl2PpEB_QwxZenpT-A3hh7oZF9dXxNq1LoD9N4NT0m16dgiimLZtgVASnPQn0C1O5PfMp2Eou-NJeQ3HBMk03Bjh2hvbmXCc_PZDA6laNe-xRN"
+
+  },
+  {
+    "id": "5",
+    "name": "LS2 Rapid Helmet",
+    "sku": "LS2-RPD-330",
+    "brand": "LS2",
+    "category": "Modular",
+    "mrp": 3200,
+    "sellingPrice": 2799,
+    "stock": 19,
+    "status": "Active",
+    "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRbImYH6Gwl2PpEB_QwxZenpT-A3hh7oZF9dXxNq1LoD9N4NT0m16dgiimLZtgVASnPQn0C1O5PfMp2Eou-NJeQ3HBMk03Bjh2hvbmXCc_PZDA6laNe-xRN"
+
+  }
+]
